@@ -1,0 +1,63 @@
+{
+  "title": "Data and code for Data-Efficient Correction of Neural Density Functionals for Coupled-Cluster Atomization Energies",
+  "description": "<p>Companion data and code for a study of data-efficient corrections to molecular atomization energies. The original ZIP contains compact MSR-ACC/TAE25 analysis tables and split identifiers, primary and descriptor-ablation results, analysis and verification scripts, historical exploratory outputs, and W4-17 benchmark and reconstruction files.</p><p>Download the repository snapshot and extract the original Feng_NeuralDFTCorrection_Data.zip inside it. The snapshot includes the README, rights notice, and GNU GPL v3 text. The original ZIP has SHA-256 72e6085a29f86f646b4c4952a29acc7744ea22013bacadecf323c5833ec48ab1.</p><p>Component-specific reuse terms apply. The MSR-ACC/TAE25 source data are under CDLA-Permissive-2.0. The W4-17 geometries and reference table are supplied under the GNU GPL v3 terms of the ACCDB distribution. The rights holders reserve their rights in the study’s original code and materials. The archive is publicly downloadable.</p>",
+  "version": "1.0.0",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "other-closed",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Feng, Guohao",
+      "affiliation": "Shanghai Jiao Tong University"
+    },
+    {
+      "name": "Shen, Wei",
+      "affiliation": "Shanghai Jiao Tong University"
+    },
+    {
+      "name": "Sun, Hongqi",
+      "affiliation": "Shanghai Sinyang Semiconductor Materials Co., Ltd."
+    },
+    {
+      "name": "Wang, Xiaokun",
+      "affiliation": "East China Normal University"
+    },
+    {
+      "name": "Hang, Tao",
+      "affiliation": "Shanghai Jiao Tong University"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.17629321",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.15783826",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.1002/jcc.24854",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1002/jcc.25761",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://github.com/peverati/ACCDB/tree/bd1f68947daab2370edccd4339cc0390dc562c29",
+      "relation": "isDerivedFrom"
+    }
+  ],
+  "keywords": [
+    "density functional theory",
+    "atomization energies",
+    "delta learning",
+    "coupled cluster"
+  ]
+}
