@@ -1,0 +1,7 @@
+# Reuse rights and upstream notices
+
+The package is a collection of original research materials and third-party data. Each component retains the terms below. The original ZIP is preserved as supplied.
+
+- The MSR-ACC/TAE25 source data in the compact tables are provided under the Community Data License Agreement – Permissive, Version 2.0. The full license text is included inside the ZIP at `JCTC_analysis_data/data/CDLA-Permissive-2.0.txt`. [Revised source record](https://doi.org/10.5281/zenodo.17629321) · [2025 source record](https://doi.org/10.5281/zenodo.15783826)
+- The W4-17 geometry files in `JCTC_analysis_data/w417/xyz/` and the reference table at `JCTC_analysis_data/w417/DatasetEval.W4-17_kcal.csv` are verbatim copies of the ACCDB distribution. The GNU General Public License, version 3, accompanies these files and applies to the ACCDB material carried into the package, including reproductions of that material in analysis tables. Please credit both the benchmark authors and the ACCDB distribution. [GNU GPL v3 text](ACCDB-GPL-3.0.txt) · [ACCDB source snapshot](https://github.com/peverati/ACCDB/tree/bd1f68947daab2370edccd4339cc0390dc562c29) · [ACCDB publication](https://doi.org/10.1002/jcc.25761) · [W4-17 publication](https://doi.org/10.1002/jcc.24854)
+- The respective rights holders reserve their rights in the study's original code and materials. Public access to the package does not grant a general reuse license for those original materials. The rights granted by the upstream licenses continue to apply to their respective components.
