@@ -2,6 +2,18 @@
 
 This repository contains the companion analysis package `Feng_NeuralDFTCorrection_Data.zip`. The package supports a comparison of the pretrained Skala neural density functional, Δ-learning corrections, and a multi-fidelity stack for molecular atomization energies. Download the source snapshot from the [GitHub Releases page](https://github.com/FengGuoHaoSJTU/FengGuoHaoSJTU/releases) to get the original ZIP together with its license notices.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24716634.svg)](https://doi.org/10.5281/zenodo.24716634)
+
+## Archived release
+
+- Version 1.0.0 DOI [10.5281/zenodo.24716634](https://doi.org/10.5281/zenodo.24716634)
+- Concept DOI for all versions `10.5281/zenodo.24716633`
+- [Zenodo archive record](https://zenodo.org/records/24716634)
+- [Download the archived repository snapshot](https://zenodo.org/records/24716634/files/FengGuoHaoSJTU/FengGuoHaoSJTU-v1.0.0.zip?download=1)
+- [GitHub Release v1.0.0](https://github.com/FengGuoHaoSJTU/FengGuoHaoSJTU/releases/tag/v1.0.0)
+
+Extract the repository snapshot to find the original `Feng_NeuralDFTCorrection_Data.zip`, the README, and the accompanying license notices.
+
 ## Archive contents
 
 All paths are relative to `JCTC_analysis_data/`, the top-level directory in the original ZIP.
