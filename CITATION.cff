@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this data and code package, please cite it using the metadata in this file."
+type: dataset
+title: "Data and code for Data-Efficient Correction of Neural Density Functionals for Coupled-Cluster Atomization Energies"
+version: "1.0.0"
+repository-code: "https://github.com/FengGuoHaoSJTU/FengGuoHaoSJTU"
+abstract: "Analysis scripts, compact MSR-ACC/TAE25 tables, saved run results and summaries, historical exploratory outputs, and W4-17 benchmark files for a study of data-efficient corrections to atomization energies."
+authors:
+  - family-names: Feng
+    given-names: Guohao
+    affiliation: Shanghai Jiao Tong University
+  - family-names: Shen
+    given-names: Wei
+    affiliation: Shanghai Jiao Tong University
+  - family-names: Sun
+    given-names: Hongqi
+    affiliation: Shanghai Sinyang Semiconductor Materials Co., Ltd.
+  - family-names: Wang
+    given-names: Xiaokun
+    affiliation: East China Normal University
+  - family-names: Hang
+    given-names: Tao
+    affiliation: Shanghai Jiao Tong University
+keywords:
+  - density functional theory
+  - atomization energies
+  - delta learning
+  - coupled cluster
